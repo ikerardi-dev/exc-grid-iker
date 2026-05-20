@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f0f0f0;
+  padding: 40px 30px;
+  font-family: sans-serif;
+}
+
+h1 {
+  font-size: 2.2rem;
+  font-weight: 900;
+  margin-bottom: 4px;
+}
+
+h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+/* === DESKTOP: 6 columnas === */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+}
+
+.color {
+  padding: 28px 10px;
+  border-radius: 8px;
+  text-align: center;
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: white;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.color--full { grid-column: 1 / -1; }
+.color--wide { grid-column: 4 / 7; }
+
+/* === TABLET: 4 columnas === */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .color--wide {
+    grid-column: 1 / -1;
+  }
+}
+
+/* === MOBILE: 3 columnas === */
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .color--wide {
+    grid-column: 1 / -1;
+  }
+}
